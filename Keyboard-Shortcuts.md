@@ -9,6 +9,7 @@ Shortcut | Meaning
 Command p | Open command palette
 Command d | Go to definition
 Command Shift d | Create the definition
+Command u | Show dependents
 Command e | Go to namespace
 Command Shift a | Toggle analytics view
 Command j | Go to definition below on the sidebar
