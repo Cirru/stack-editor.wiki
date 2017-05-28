@@ -1,6 +1,4 @@
 
-## Develop
-
 ### Steps to run the project
 
 This demo itself is a based on Stack Editor, so you can clone this repo and try.
