@@ -1,4 +1,4 @@
-Stack Editor is based on [Cirru Editor][cirru-editor] so mind the shortcuts of the editor itself.
+Stack Editor is based on [Cirru Editor(with more shortcuts)][cirru-editor] so mind the shortcuts of the editor itself.
 
 [cirru-editor]: https://github.com/Cirru/respo-cirru-editor/wiki/Keyboard-Shortcuts
 
