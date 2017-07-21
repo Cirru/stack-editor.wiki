@@ -9,9 +9,9 @@ Shortcut | Meaning
 Command p | Open command palette
 Command d | Go to definition
 Command Shift d | Create the definition
-Command u | Show dependents
+Command u | Show dependents(not in cumulo-editor)
 Command e | Go to namespace
-Command Shift a | Toggle analytics view
+Command Shift a | Toggle analytics view(not in cumulo-editor)
 Command j | Go to definition below on the sidebar
 Command k | Go to definition above on the sidebar
 Esc | Close command palette
